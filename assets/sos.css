@@ -1,0 +1,90 @@
+#baslik {
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 10px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #38bdf8;
+  text-shadow:
+    0 0 1px #38bdf8,
+    0 0 1px #38bdf8,
+    0 0 20px #38bdf8,
+    0 0 40px #0ea5e9;
+  font-family: 'Arial Black', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #2c3e50);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+#oyunAlani {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 12px;
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #111827;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.kutu {
+  width: 90px;
+  height: 90px;
+  background: #1f2937;
+  border-radius: 12px;
+  font-size: 38px;
+  font-weight: bold;
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.kutu:hover {
+  background: #334155;
+  transform: scale(1.05);
+}
+
+.kutu:contains("S") {
+  color: #ef4444;
+}
+
+#hamleSirasi {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#puan1, #puan2 {
+  font-size: 18px;
+  margin: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
